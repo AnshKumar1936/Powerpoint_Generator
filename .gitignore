@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Virtualenv
+venv/
+ENV/
+env/
+.venv/
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test/coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local data/uploads/outputs
+uploads/
+output/
+
+# Notebooks and checkpoints
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/
+
+# Cache
+**/__pycache__/
+.cache/
+.mypy_cache/
+
+

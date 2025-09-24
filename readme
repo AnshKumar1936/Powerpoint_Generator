@@ -1,0 +1,11 @@
+python -m venv venv
+venv\Scripts\activate
+
+
+
+backend
+uvicorn src.api.main:app --reload
+
+
+frontend
+streamlit run src/ui/app.py
